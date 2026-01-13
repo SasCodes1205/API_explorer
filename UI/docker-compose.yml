@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  app:
+    container_name: EntutionReactCore
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"  # Exposing frontend on port 3000
+      - "3001:3001"  # Exposing backend on port 3001
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge

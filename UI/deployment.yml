@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: integration-queue
+  labels:
+    app: integration-queue
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: integration-queue
+  template:
+    metadata:
+      labels:
+        app: integration-queue
+    spec:
+      containers:
+      - name: integrationqueueuiwebreact
+        image: isurubuddhasinghe/integrationqueueuiwebreact:latest
+        ports:
+        - containerPort: 2929

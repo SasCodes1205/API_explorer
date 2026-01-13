@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@mui/icons-material": "^7.0.2",
+    "@mui/material": "^7.0.2",
+    "dayjs": "^1.11.13",
+    "recharts": "^2.15.3",
+    "uuid": "^11.1.0"
+  }
+}

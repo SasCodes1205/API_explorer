@@ -1,0 +1,1 @@
+export const isRtlLanguage = (lang: string) => ['ar', 'he', 'fa', 'ur'].includes(lang);

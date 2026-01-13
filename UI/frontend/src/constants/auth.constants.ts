@@ -1,0 +1,17 @@
+
+const BASE_URL = "http://localhost:5277/api";
+
+export const authConstants = {
+  POST_LOGIN_REQUEST: "POST_LOGIN_REQUEST",
+  POST_LOGIN_SUCCESS: "POST_LOGIN_SUCCESS",
+  POST_LOGIN_ERROR: "POST_LOGIN_ERROR",
+
+  POST_LOGOUT_REQUEST: "POST_LOGOUT_REQUEST",
+  POST_LOGOUT_SUCCESS: "POST_LOGOUT_SUCCESS",
+  POST_LOGOUT_ERROR: "POST_LOGOUT_ERROR",
+};
+
+export const authApiConstants = {
+  POST_LOGIN: `${BASE_URL}/auth/login`,
+  POST_LOGOUT: `${BASE_URL}/auth/logout`,
+};

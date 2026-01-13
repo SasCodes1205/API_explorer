@@ -1,0 +1,52 @@
+# Ignore build output
+bin/
+obj/
+
+# Ignore user-specific files
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Ignore Visual Studio/VS Code settings
+.vscode/
+*.vs/
+*.vscode/
+
+# Ignore NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# Ignore logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+
+# Ignore database and migration files (optional)
+App_Data/
+app.db
+
+# Ignore environment settings
+.env
+.env.development
+.env.production
+
+# Ignore compiled code
+*.dll
+*.exe
+*.pdb
+*.cache
+*.pid
+*.lock
+*.db
+*.sqlite
+
+# Ignore Rider/JetBrains files
+.idea/
+*.sln.iml
+
+# Ignore Resharper/VS Code settings
+.ReSharper/

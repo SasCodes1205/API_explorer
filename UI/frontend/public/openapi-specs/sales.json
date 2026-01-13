@@ -1,0 +1,44 @@
+
+
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Sales Module API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/sales": {
+      "put": {
+        "summary": "Update a sale",
+        "tags": ["Sales & Marketing"],
+        "responses": {
+          "200": {
+            "description": "Sale updated successfully",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "amount": {
+                        "type": "number"
+                      },
+                      "date": {
+                        "type": "string",
+                        "format": "date"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

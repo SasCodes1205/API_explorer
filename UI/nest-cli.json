@@ -1,0 +1,9 @@
+{
+    "collection": "@nestjs/schematics",
+    "sourceRoot": "backend/src",
+    "compilerOptions": {
+      "watchAssets": true ,
+       "tsConfigPath": "./backend/tsconfig.backend.json"
+    }
+  }
+  

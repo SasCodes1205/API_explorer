@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "es2018",                        // Specify ECMAScript target version
+    "module": "esnext",                        // Specify module system (ESNext for tree-shaking)
+    "strict": true, 
+    "resolveJsonModule": true,                          // Enable strict type-checking
+    "esModuleInterop": true,    
+    "moduleResolution": "Node",               // Enable compatibility with CommonJS modules
+    "forceConsistentCasingInFileNames": true,  // Enforce consistent file naming 
+    "jsx": "react-jsx",
+    "types": ["react", "react-dom","mocha","jest"],
+    "allowSyntheticDefaultImports": true,
+     "skipLibCheck": true,                      // Skip type checking of declaration files
+    "declaration": true,                       // Generate corresponding .d.ts files
+    "sourceMap": true,                         // Generate source maps
+    "outDir": "./dist",                   // Specify output directory for compiled files
+    "baseUrl": ".",  
+    "noImplicitAny": false,                    // Base directory to resolve non-relative module names
+    "paths": {                                 // Path mapping for module resolution
+      "@/*": ["src/*"]
+    },
+    "lib": ["dom", "esnext"]                   // Libraries to include
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"], // Specify files to include in compilation
+  "exclude": ["node_modules"]                 // Specify files to exclude from compilation
+}
